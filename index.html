@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- منع الأرشفة والظهور في محركات البحث -->
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="googlebot" content="noindex, nofollow">
+  <title>حسابات التواصل</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f1926;
+      --bg-grad: #162436;
+      --card: rgba(255, 255, 255, 0.045);
+      --card-hover: rgba(201, 168, 106, 0.14);
+      --gold: #c9a86a;
+      --gold-soft: rgba(201, 168, 106, 0.32);
+      --text: #f5f2eb;
+      --muted: #9aa7b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Tajawal", system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, var(--bg-grad) 0%, var(--bg) 70%);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 28px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+    }
+
+    .badge {
+      width: 78px;
+      height: 78px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      background: rgba(201, 168, 106, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--gold);
+      box-shadow: 0 0 24px rgba(201, 168, 106, 0.14);
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .bio {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .divider {
+      width: 72px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 0 auto 26px;
+    }
+
+    .links-list {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--gold-soft);
+      border-radius: 14px;
+      padding: 14px 18px;
+      transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+      backdrop-filter: blur(8px);
+    }
+
+    .link-btn:hover,
+    .link-btn:active {
+      background: var(--card-hover);
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .link-main {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-align: right;
+    }
+
+    .icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(201, 168, 106, 0.12);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .icon-box svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .link-title {
+      font-size: 16px;
+      font-weight: 700;
+      display: block;
+    }
+
+    .link-user {
+      font-size: 13px;
+      color: var(--muted);
+      direction: ltr;
+      display: inline-block;
+    }
+
+    .arrow {
+      color: var(--gold);
+      font-size: 18px;
+      opacity: 0.8;
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 13px;
+      color: var(--muted);
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="badge" id="avatar-letter">✦</div>
+    <h1 id="site-name"></h1>
+    <p class="bio" id="site-bio"></p>
+    <div class="divider"></div>
+    <nav class="links-list" id="links-list" aria-label="حسابات التواصل"></nav>
+    <footer id="site-footer"></footer>
+  </main>
+
+  <script src="links.js"></script>
+  <script>
+    const ICONS = {
+      instagram: '<svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>',
+      telegram: '<svg viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>',
+      tiktok: '<svg viewBox="0 0 24 24"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>',
+      x: '<svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
+      youtube: '<svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>',
+      snapchat: '<svg viewBox="0 0 24 24"><path d="M12.2 2c3.2 0 5.4 2.1 5.6 5.4l.1 2.1c.3.1.8 0 1.2.1.5.1.8.4.8.8 0 .5-.5.8-1.2 1-.3.1-.5.2-.5.4 0 .2.1.4.2.7.5 1.2 1.4 2.2 2.9 2.6.4.1.6.3.6.6 0 .4-.4.8-1.4 1-.4.1-.7.2-.8.5-.1.3-.2.7-.6.7-.4 0-1-.2-1.7-.2-.8 0-1.4.3-2.1.8-.8.5-1.7 1.1-3.1 1.1s-2.3-.6-3.1-1.1c-.7-.5-1.3-.8-2.1-.8-.7 0-1.3.2-1.7.2-.4 0-.5-.4-.6-.7-.1-.3-.4-.4-.8-.5-1-.2-1.4-.6-1.4-1 0-.3.2-.5.6-.6 1.5-.4 2.4-1.4 2.9-2.6.1-.3.2-.5.2-.7 0-.2-.2-.3-.5-.4-.7-.2-1.2-.5-1.2-1 0-.4.3-.7.8-.8.4-.1.9 0 1.2-.1l.1-2.1C6.8 4.1 9 2 12.2 2z"/></svg>',
+      whatsapp: '<svg viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.57 14.87L2 22l5.28-1.38A9.9 9.9 0 1 0 12.04 2m5.81 13.97c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.42-.13-.97-.32-1.67-.62-2.94-1.27-4.86-4.24-5.01-4.44-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.29.59-.37.78-.37h.57c.18 0 .43-.07.67.51.24.59.83 2.04.9 2.19.08.15.13.32.03.52-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.29.15.46.12.64-.07.17-.2.73-.86.93-1.15.2-.3.39-.25.66-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.08.13.08.73-.16 1.41z"/></svg>',
+      facebook: '<svg viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.33-.04-1.56-.14-2.86-.14-2.72 0-4.64 1.66-4.64 4.7v2.8H7v4h3V22h4v-8.5z"/></svg>',
+      email: '<svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>',
+      website: '<svg viewBox="0 0 24 24"><path d="M10.59 13.41a1 1 0 0 0 1.41 0l4.59-4.59a3 3 0 0 0-4.24-4.24l-1.8 1.8a1 1 0 1 0 1.41 1.41l1.8-1.8a1 1 0 1 1 1.41 1.41l-4.59 4.59a1 1 0 0 0 0 1.42zM13.41 10.59a1 1 0 0 0-1.41 0l-4.59 4.59a3 3 0 1 0 4.24 4.24l1.8-1.8a1 1 0 1 0-1.41-1.41l-1.8 1.8a1 1 0 1 1-1.41-1.41l4.59-4.59a1 1 0 0 0 0-1.42z"/></svg>'
+    };
+
+    if (typeof SITE_CONFIG !== "undefined") {
+      document.title = SITE_CONFIG.name || "حسابات التواصل";
+      document.getElementById("site-name").textContent = SITE_CONFIG.name || "";
+      document.getElementById("site-bio").textContent = SITE_CONFIG.bio || "";
+      document.getElementById("site-footer").textContent = SITE_CONFIG.footer || "";
+
+      const firstChar = (SITE_CONFIG.name || "").trim().charAt(0);
+      if (firstChar) {
+        document.getElementById("avatar-letter").textContent = firstChar.toUpperCase();
+      }
+
+      const list = document.getElementById("links-list");
+      (SITE_CONFIG.links || []).forEach(item => {
+        if (!item.url || !/^(https?:\/\/|mailto:)/i.test(item.url)) return;
+
+        const a = document.createElement("a");
+        a.className = "link-btn";
+        a.href = item.url;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+
+        const main = document.createElement("div");
+        main.className = "link-main";
+
+        const iconBox = document.createElement("span");
+        iconBox.className = "icon-box";
+        iconBox.innerHTML = ICONS[(item.icon || "").toLowerCase()] || ICONS.website;
+
+        const textWrap = document.createElement("div");
+        const title = document.createElement("span");
+        title.className = "link-title";
+        title.textContent = item.title || "";
+        textWrap.appendChild(title);
+
+        if (item.username) {
+          const user = document.createElement("span");
+          user.className = "link-user";
+          user.textContent = item.username;
+          textWrap.appendChild(user);
+        }
+
+        main.appendChild(iconBox);
+        main.appendChild(textWrap);
+
+        const arrow = document.createElement("span");
+        arrow.className = "arrow";
+        arrow.textContent = "←";
+
+        a.appendChild(main);
+        a.appendChild(arrow);
+        list.appendChild(a);
+      });
+    }
+  </script>
+</body>
+</html>
