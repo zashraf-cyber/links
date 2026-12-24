@@ -4,24 +4,17 @@ const SITE_CONFIG = {
   bio: "كاتب ومؤلف | روايات وتنمية بشرية",
   footer: "شكرًا لقراءتك ومرورك من هنا",
 
-  // إذا رفعت صورة الشعار داخل المستودع باسم logo.png اكتب "logo.png" هنا، أو اتركه فارغًا ليظهر شعار ZA الملوّن تلقائيًا
-  logo: "",
+  // اسم صورة الشعار المرفوعة في المستودع
+  logo: "logo.png",
 
-  // قسم: مؤلفات الكاتب (لإضافة أي كتاب جديد انسخ مجموعة { ... } وضعها هنا)
+  // قسم: مؤلفات الكاتب
   books: [
     {
       title: "أوتار الروح الممزقة – الجزء الأول",
       category: "رواية",
-      year: "2026",
-      url: "" // اختياري: ضع رابط الكتاب إن وجد، أو اتركه فارغًا للعرض فقط
+      year: "قريباً...",
+      url: "" // ضع رابط الكتاب هنا عند نشره
     }
-    // لإضافة كتاب تنمية بشرية لاحقًا، احذف علامتي // من بداية الأسطر التالية وعدّل الاسم:
-    // ,{
-    //   title: "عنوان كتاب التنمية البشرية",
-    //   category: "تنمية بشرية",
-    //   year: "قريبًا",
-    //   url: ""
-    // }
   ],
 
   // قسم: حسابات التواصل
@@ -29,14 +22,14 @@ const SITE_CONFIG = {
   links: [
     {
       title: "إنستغرام",
-      username: "@z_ashraf2",
-      url: "https://instagram.com/z_ashraf2",
+      username: "@z.ashraf.ar",
+      url: "https://instagram.com/z.ashraf.ar",
       icon: "instagram"
     },
     {
       title: "قناة تليجرام",
-      username: "@Z_ASHRAF1",
-      url: "https://t.me/Z_ASHRAF1",
+      username: "@z_ashraf_ar",
+      url: "https://t.me/z_ashraf_ar",
       icon: "telegram"
     }
   ]
